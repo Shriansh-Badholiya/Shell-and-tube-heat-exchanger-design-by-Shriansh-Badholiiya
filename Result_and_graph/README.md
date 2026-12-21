@@ -44,6 +44,6 @@
 
 - Heat transfer area requirement: Passed
 - Pressure drop constraint: Passed
-- Tube-pass arrangement: Passed
+- Tube-pass arrangement : Passed
 - Tube-side Reynolds number criterion: Passed
 - Energy balance: Passed (0% error)
