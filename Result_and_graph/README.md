@@ -47,5 +47,3 @@
 - Tube-pass arrangement: Passed
 - Tube-side Reynolds number criterion: Passed
 - Energy balance: Passed (0% error)
-
-**Note:** These are preliminary computational results based on assumed operating conditions and simplified design correlations. They are not experimentally validated.
