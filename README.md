@@ -20,9 +20,9 @@ The complete project folder, including the Python notebook, graphs, calculations
 
 ### Main Files
 
-- [Python Model Notebook](ADD_COLAB_LINK_HERE)
-- [Results and Graphs](figures/)
-- [Final Project Report (PDF)](docs/)
+- [Python Model Notebook](https://colab.research.google.com/drive/1jdIJruK4PoZEASCv02iEs8UOOT33Bh90?usp=sharing)
+- [Results and Graphs](Result_and_graph/)
+- [Final Project Report (PDF)](Heat_Exchanger_Report.pdf)
 
 ### Key Project Features
 
